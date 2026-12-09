@@ -1,5 +1,6 @@
 # My-MicroPad
-<img width="816" height="498" alt="Screenshot 2026-11-21 182354" src="https://github.com/user-attachments/assets/920d686f-8711-4df9-b81c-54867cd394fa" />
+<img width="645" height="358" alt="Screenshot 2026-12-09 175436" src="https://github.com/user-attachments/assets/f66762a9-3fca-4c9e-b123-f29eb89e78e3" />
+
 
 
 I made a 3X3 based 9 switch Micropad for myself . The board has per switch diode to prevent ghosting . The Micropad is mainly for general shotcuts like (cut,copy paste,screenshot and to open specific wondows / shortcuts for specific functions .)  It is based on Arduino Pro Micro , I choosed it because it is small in size and fit's the requirements for the micropad perfectly . This is my first hardware project that I worked on and it was really fun . I made the PCB on Kicad and the 3D CAD on fuion 360.
@@ -36,7 +37,7 @@ I made a 3X3 based 9 switch Micropad for myself . The board has per switch diode
 <img width="900" height="541" alt="Screenshot 2026-11-11 174027" src="https://github.com/user-attachments/assets/3d795d78-1098-4b8a-9576-ad74a991e5fc" />
 
 ### 3D Render <br><br>
-<img width="816" height="498" alt="Screenshot 2026-11-21 182354" src="https://github.com/user-attachments/assets/d38eaaa1-7367-4c42-9527-ff4ed25555ee" />
-<img width="828" height="538" alt="Screenshot 2026-11-21 182338" src="https://github.com/user-attachments/assets/a6834204-a356-4da0-8255-1915ace50313" />
+<img width="750" height="423" alt="Screenshot 2026-12-09 181927" src="https://github.com/user-attachments/assets/b2872c76-451a-4bc4-8cab-c5fa3d620d5f" />
+<img width="645" height="358" alt="Screenshot 2026-12-09 175436" src="https://github.com/user-attachments/assets/67497632-0d62-48b0-9a32-010a6157c206" />
 
 
